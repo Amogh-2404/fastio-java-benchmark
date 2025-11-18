@@ -1,0 +1,35 @@
+======================================
+   FastIO Java Benchmark Runner
+======================================
+
+Compiling Java files...
+Compilation successful!
+
+Running benchmarks...
+
+======================================================================
+             Java FastIO Benchmark Comparison
+======================================================================
+
+Test parameters:
+  Input file: test_input.txt
+  Number of integers: 1,000,000
+
+----------------------------------------------------------------------
+Method 1: Scanner
+  Execution time: 0.375 seconds
+  Memory used: 39.23 MB
+  Sum (verification): 16378393644
+----------------------------------------------------------------------
+Method 2: BufferedReader
+  Execution time: 0.091 seconds
+  Memory used: 11.54 MB
+  Sum (verification): 16378393644
+----------------------------------------------------------------------
+Method 3: FastReader
+  Execution time: 0.053 seconds
+  Memory used: 43.93 MB
+  Sum (verification): 16378393644
+======================================================================
+
+Benchmark completed!
